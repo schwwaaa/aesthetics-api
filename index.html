@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="Aesthetics API documentation in an Acid Design interface.">
+  <title>Aesthetics API — Acid Design</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="page-frame" aria-hidden="true"></div>
+
+  <nav class="site-nav">
+    <a class="brand" href="#top" aria-label="Aesthetics API home">
+      <span class="wire-globe mini" aria-hidden="true"></span>
+      <span>AESTHETICS API</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">MENU</button>
+    <div class="nav-links" id="nav-links">
+      <a href="#purpose">Purpose</a>
+      <!-- <a href="docs.html">Docs</a> -->
+      <a href="#setup">Setup</a>
+      <a href="#endpoints">Endpoints</a>
+      <a href="#examples">Examples</a>
+      <a href="#explorer">Explorer</a>
+      <a href="#license">License</a>
+    </div>
+    <a class="nav-cta" href="docs.html">TECHNICAL DOCS <span>→</span></a>
+    <!-- <span class="smiley tiny" aria-hidden="true">☺</span> -->
+  </nav>
+
+  <main id="top">
+    <header class="hero acid-section">
+      <div class="left-rail" aria-hidden="true">
+        <span class="crosshair"></span>
+        <span class="vertical-type">ACIDGRAFIX</span>
+        <span class="barcode"></span>
+        <span class="rail-glyphs">＋<br>✦<br>＋<br>✧<br>＋</span>
+      </div>
+
+      <div class="hero-copy">
+        <p class="kicker">MOODBOARD DATA FROM THE AESTHETICS WIKI</p>
+        <div class="hero-title" aria-label="Aesthetics API">
+          <img src="assets/chrome-aesthetics.png" alt="AESTHETICS" class="chrome-title">
+          <span class="api-title">API</span>
+        </div>
+        <p class="hero-lede">The AESTHETICS API serves names, links, and moodboard images for 200+ aesthetics as clean, lightweight JSON.</p>
+
+        <div class="stat-row" aria-label="API statistics">
+          <div class="stat-card"><span class="stat-icon">◎</span><b>219</b><small>AESTHETICS</small></div>
+          <div class="stat-card"><span class="stat-icon">⌘</span><b>6</b><small>ENDPOINTS</small></div>
+          <div class="stat-card"><span class="stat-icon">⊘</span><b>0</b><small>AUTH REQUIRED</small></div>
+        </div>
+
+        <div class="hero-actions">
+          <a class="acid-button primary" href="#setup">QUICK START <span>→</span></a>
+          <a class="acid-button ghost" href="#explorer">OPEN EXPLORER <span class="spark">✦</span></a>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="contour contour-a"></div>
+        <div class="contour contour-b"></div>
+        <div class="orbital-copy top">AESTHETICS DB · 219 · ACID SYSTEMS ·</div>
+        <div class="orbit-ring"></div>
+        <div class="smiley-shell">
+          <img src="assets/chrome-smiley.png" alt="" class="chrome-smiley">
+        </div>
+        <span class="hero-star">✦</span>
+        <span class="tech-label">ACID SYSTEMS<br><small>v1.0</small></span>
+        <div class="symbol-grid">
+          <span>✦</span><span>＋</span><span>＋</span>
+          <span>⌖</span><span>＋</span><span>＋</span>
+          <span>▦</span><span>◎</span><span>＋</span>
+        </div>
+        <div class="zebra-card"></div>
+      </div>
+    </header>
+
+    <section class="split-section acid-section" id="purpose">
+      <article class="purpose-panel">
+        <h2><span class="heading-icon">◎</span> PURPOSE</h2>
+        <p>The AESTHETICS API is a free, open JSON API providing structured data about internet aesthetics — including names, descriptions, references, and moodboard images.</p>
+        <p>It exists to help developers, designers, and researchers build tools, visualizations, and experiences around aesthetic culture.</p>
+        <ul class="check-list">
+          <li>Curated from the Aesthetics Wiki</li>
+          <li>Clean, consistent, and easy to use</li>
+          <li>No authentication required</li>
+          <li>Open source &amp; community driven</li>
+        </ul>
+      </article>
+
+      <article class="quick-panel" id="setup">
+        <h2><span class="heading-icon starburst">✹</span> QUICK START</h2>
+        <div class="quick-grid">
+          <ol class="quick-steps">
+            <li>
+              <span class="number">1</span>
+              <div><h3>Base URL</h3><p>All API requests start with the base URL.</p></div>
+              <code>http://127.0.0.1:8000</code>
+            </li>
+            <li>
+              <span class="number">2</span>
+              <div><h3>Make a Request</h3><p>Use any endpoint to get started.</p></div>
+              <code>GET /aesthetics</code>
+            </li>
+            <li>
+              <span class="number">3</span>
+              <div><h3>Parse the JSON</h3><p>All responses are returned as JSON.</p></div>
+              <code>Content-Type: application/json</code>
+            </li>
+            <li>
+              <span class="number">4</span>
+              <div><h3>Use the Data</h3><p>Build apps, sites, or tools with the data.</p></div>
+              <code>Enjoy building! ⚡</code>
+            </li>
+          </ol>
+          <aside class="no-auth-poster" aria-label="No auth, just data">
+            <div class="poster-globe wire-globe"></div>
+            <div class="poster-bottom">
+              <strong>NO AUTH<br>JUST DATA</strong>
+              <div class="poster-smile">☺</div>
+              <div class="mini-barcode"></div>
+              <small>AESTHETICS.WIKI</small>
+            </div>
+          </aside>
+        </div>
+      </article>
+    </section>
+
+    <section class="endpoint-section acid-section" id="endpoints">
+      <h2><span class="heading-icon wire-globe mini"></span> ENDPOINTS</h2>
+      <div class="endpoint-grid">
+        <article class="endpoint-card">
+          <header><code>/aesthetics</code><span>GET</span></header>
+          <p>Retrieve a list of all aesthetics.</p>
+          <b>Query</b><ul><li>limit (optional)</li><li>offset (optional)</li></ul>
+          <b>Returns</b><p>Array of aesthetics</p>
+        </article>
+        <article class="endpoint-card">
+          <header><code>/aesthetics/{slug}</code><span>GET</span></header>
+          <p>Retrieve a single aesthetic by slug.</p>
+          <b>Params</b><ul><li>slug (string)</li></ul>
+          <b>Returns</b><p>Aesthetic object</p>
+        </article>
+        <article class="endpoint-card">
+          <header><code>/aesthetics/{slug}/image</code><span>GET</span></header>
+          <p>Get the primary moodboard image for an aesthetic.</p>
+          <b>Params</b><ul><li>slug (string)</li></ul>
+          <b>Returns</b><p>Image URL (string)</p>
+        </article>
+        <article class="endpoint-card">
+          <header><code>/random</code><span>GET</span></header>
+          <p>Get a random aesthetic.</p>
+          <b>Query</b><ul><li>exclude (optional)</li></ul>
+          <b>Returns</b><p>Aesthetic object</p>
+        </article>
+        <article class="endpoint-card">
+          <header><code>/search?q=</code><span>GET</span></header>
+          <p>Search aesthetics by name or keyword.</p>
+          <b>Query</b><ul><li>q (string)</li><li>limit (optional)</li></ul>
+          <b>Returns</b><p>Array of matches</p>
+        </article>
+        <article class="endpoint-card">
+          <header><code>/healthz</code><span>GET</span></header>
+          <p>Check API health status.</p>
+          <b>Returns</b><p>{ status: "ok" }</p>
+        </article>
+      </div>
+      <div class="endpoint-burst" aria-hidden="true">✺</div>
+    </section>
+
+    <section class="demo-section acid-section" id="examples">
+      <article class="examples-panel">
+        <h2><span class="heading-icon">✦</span> EXAMPLES</h2>
+        <div class="tabs" role="tablist" aria-label="Code examples">
+          <button class="tab is-active" role="tab" aria-selected="true" data-tab="curl">cURL</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="javascript">JavaScript</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="python">Python</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="response">JSON Response</button>
+        </div>
+
+        <div class="code-panel tab-panel is-active" data-panel="curl">
+          <button class="copy-button" aria-label="Copy cURL example">□</button>
+          <pre><code>curl -X GET <span class="syntax-string">"http://127.0.0.1:8000/aesthetics/vaporwave"</span> \
+  -H <span class="syntax-string">"Accept: application/json"</span></code></pre>
+        </div>
+        <div class="code-panel tab-panel" data-panel="javascript">
+          <button class="copy-button" aria-label="Copy JavaScript example">□</button>
+          <pre><code><span class="syntax-key">const</span> response = <span class="syntax-key">await</span> fetch(
+  <span class="syntax-string">"http://127.0.0.1:8000/random"</span>
+);
+<span class="syntax-key">const</span> aesthetic = <span class="syntax-key">await</span> response.json();</code></pre>
+        </div>
+        <div class="code-panel tab-panel" data-panel="python">
+          <button class="copy-button" aria-label="Copy Python example">□</button>
+          <pre><code><span class="syntax-key">import</span> requests
+
+result = requests.get(
+  <span class="syntax-string">"http://127.0.0.1:8000/search?q=acid"</span>
+).json()</code></pre>
+        </div>
+        <div class="code-panel tab-panel" data-panel="response">
+          <button class="copy-button" aria-label="Copy JSON response">□</button>
+          <pre><code>{
+  <span class="syntax-key">"slug"</span>: <span class="syntax-string">"vaporwave"</span>,
+  <span class="syntax-key">"name"</span>: <span class="syntax-string">"Vaporwave"</span>,
+  <span class="syntax-key">"image_url"</span>: <span class="syntax-string">"/images/vaporwave.jpg"</span>
+}</code></pre>
+        </div>
+
+        <div class="json-output">
+          <button class="copy-button" aria-label="Copy JSON output">□</button>
+          <pre><code>{
+  <span class="syntax-key">"slug"</span>: <span class="syntax-string">"vaporwave"</span>,
+  <span class="syntax-key">"name"</span>: <span class="syntax-string">"Vaporwave"</span>,
+  <span class="syntax-key">"description"</span>: <span class="syntax-string">"A nostalgic, surreal aesthetic drawing from 80s/90s consumer culture and early internet visuals."</span>,
+  <span class="syntax-key">"aliases"</span>: [<span class="syntax-string">"ヴェイパーウェイヴ"</span>, <span class="syntax-string">"vaporpunk"</span>],
+  <span class="syntax-key">"image"</span>: <span class="syntax-string">"https://cdn.aesthetics.wiki/images/vaporwave.jpg"</span>,
+  <span class="syntax-key">"wiki"</span>: <span class="syntax-string">"https://aesthetics.fandom.com/wiki/Vaporwave"</span>
+}</code></pre>
+        </div>
+      </article>
+
+      <article class="explorer-panel" id="explorer">
+        <h2>API EXPLORER <span class="crosshair inline"></span></h2>
+        <p>Try the API directly in your browser.</p>
+        <div class="explorer-grid">
+          <div class="route-list" role="tablist" aria-label="API routes">
+            <button class="route is-active" data-path="/aesthetics">GET <span>/aesthetics</span></button>
+            <button class="route" data-path="/aesthetics/{slug}" data-param="slug" data-default="cottagecore">GET <span>/aesthetics/{slug}</span></button>
+            <button class="route" data-path="/aesthetics/{slug}/image" data-param="slug" data-default="acid-design" data-image="true">GET <span>/aesthetics/{slug}/image</span></button>
+            <button class="route" data-path="/random">GET <span>/random</span></button>
+            <button class="route" data-path="/search?q={q}" data-param="q" data-default="core">GET <span>/search?q=</span></button>
+            <button class="route" data-path="/healthz">GET <span>/healthz</span></button>
+          </div>
+
+          <form class="request-form" id="request-form">
+            <label>BASE URL<input id="base-url" value="http://127.0.0.1:8000" spellcheck="false"></label>
+            <label id="param-label">QUERY PARAMETER<input id="route-param" value="" placeholder="optional"></label>
+            <button class="acid-button primary send-button" type="submit">SEND REQUEST <span>ϟ</span></button>
+          </form>
+
+          <div class="response-panel">
+            <header><span>RESPONSE</span><b id="response-status">200 OK</b></header>
+            <pre id="response-output"><code>{
+  "count": 20,
+  "next": "http://127.0.0.1:8000/aesthetics?offset=20",
+  "results": [
+    { "slug": "vaporwave", "name": "Vaporwave" },
+    { "slug": "y2k", "name": "Y2K" }
+  ]
+}</code></pre>
+            <footer id="response-time">RESPONSE TIME: 124ms</footer>
+            <div class="mesh-corner" aria-hidden="true"></div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="license-section acid-section" id="license">
+      <div class="license-heading">
+        <h2><span class="heading-icon">✣</span> LICENSE &amp; ATTRIBUTION</h2>
+        <p>Free to use for personal and commercial projects with proper attribution.</p>
+      </div>
+      <div class="license-layout">
+        <article class="license-card text-license">
+          <div class="license-graphic document-orb" aria-hidden="true"><span>TXT</span><b>©</b></div>
+          <div>
+            <h3>TEXT DATA (JSON)</h3>
+            <strong>LICENSE: CC BY-SA 3.0</strong>
+            <p>You are free to share and adapt the structured text data, including commercially, as long as you credit the Aesthetics Wiki and preserve the same license.</p>
+            <h4>REQUIREMENTS:</h4>
+            <ul><li>Attribution to Aesthetics Wiki</li></ul>
+          </div>
+        </article>
+        <article class="license-card image-license">
+          <div class="license-graphic wire-smile" aria-hidden="true">☺</div>
+          <div>
+            <h3>IMAGES (MOODBOARDS)</h3>
+            <strong>LICENSE: VARIES</strong>
+            <p>Images are hosted for reference only. Each image may have different copyright terms.</p>
+            <h4>REQUIREMENTS:</h4>
+            <ul><li>Check the source before use</li><li>Follow the original license</li></ul>
+          </div>
+        </article>
+        <aside class="credit-poster">
+          <strong>GIVE CREDIT<br>KEEP IT REAL</strong>
+          <span class="poster-face">☺</span>
+          <img src="assets/credit-texture.png" alt="Abstract acid graphic texture">
+          <div class="credit-barcode"></div>
+          <small>THANK YOU!</small>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer acid-section">
+    <a class="brand footer-brand" href="#top"><span class="wire-globe mini"></span>AESTHETICS API</a>
+    <div class="footer-burst" aria-hidden="true">✷</div>
+    <div><h3>ENDPOINTS</h3><p>/aesthetics<br>/aesthetics/{slug}<br>/aesthetics/{slug}/image</p></div>
+    <div><h3>&nbsp;</h3><p>/random<br>/search?q=<br>/healthz</p></div>
+    <div><h3>REFERENCES</h3><p><a href="docs.html">Technical Docs</a><br><a href="https://aesthetics.fandom.com/wiki/Find_Aesthetic_by_Image" target="_blank" rel="noopener">Aesthetics Wiki</a><br>GitHub Repository<br>API Status Page</p></div>
+    <div class="made-with"><h3>MADE WITH ACID</h3><span>☺</span><span>⌖</span><span class="wire-globe mini"></span></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
